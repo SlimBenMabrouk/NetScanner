@@ -1,0 +1,203 @@
+╔══════════════════════════════════════════════════════════════════════════╗
+║                    NETSCANNER SPEED CHEAT SHEET                          ║
+╚══════════════════════════════════════════════════════════════════════════╝
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ QUICK ANSWER: How to make scanning faster?                              │
+├──────────────────────────────────────────────────────────────────────────┤
+│                                                                          │
+│  1. Use T4 or T5 timing (select in GUI)                                 │
+│  2. Scan fewer ports (10-100 instead of 1000+)                          │
+│  3. Uncheck "Service Detection" and "OS Detection"                      │
+│                                                                          │
+│  Result: 10-50x faster! ⚡                                               │
+│                                                                          │
+└──────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ TIMING TEMPLATES (Select in GUI)                                        │
+├──────────────────────────────────────────────────────────────────────────┤
+│                                                                          │
+│  T0 (Paranoid)   ▓░░░░  Very Slow    (16+ minutes)                      │
+│  T1 (Sneaky)     ▓▓░░░  Slow         (8-10 minutes)                     │
+│  T2 (Polite)     ▓▓▓░░  Moderate     (5-8 minutes)                      │
+│  T3 (Normal)     ▓▓▓▓░  Default      (2-5 minutes)  ⭐ Default          │
+│  T4 (Aggressive) ▓▓▓▓▓  Fast         (1-2 minutes)  ⭐ Recommended      │
+│  T5 (Insane)     ▓▓▓▓▓  Very Fast    (30-60 seconds)                    │
+│                                                                          │
+└──────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ PORT SELECTION (Enter in "Ports" field)                                 │
+├──────────────────────────────────────────────────────────────────────────┤
+│                                                                          │
+│  Ports to Scan          Time        Coverage    When to Use             │
+│  ─────────────────────────────────────────────────────────────────────  │
+│  10 ports               10-20s      ~60%        Quick check             │
+│  20 ports               30-60s      ~70%        Fast scan               │
+│  100 ports              2-5m        ~80%        Balanced ⭐             │
+│  1000 ports (empty)     5-10m       ~95%        Thorough                │
+│  All ports (1-65535)    30-60m      100%        Complete audit          │
+│                                                                          │
+│  Examples:                                                               │
+│  • 80,443                    → Just web ports (5 seconds)               │
+│  • 21,22,80,443,3389,8080    → Common ports (20 seconds)                │
+│  • (leave empty)             → Top 1000 ports (5-10 minutes)            │
+│                                                                          │
+└──────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ DETECTION OPTIONS (Checkboxes in GUI)                                   │
+├──────────────────────────────────────────────────────────────────────────┤
+│                                                                          │
+│  Option                    Time Added    Info Gained                    │
+│  ────────────────────────────────────────────────────────────────────   │
+│  ☐ Service Detection       +2-5s/port    Service name & version         │
+│  ☐ OS Detection            +3-10s/host   Operating system               │
+│  ☐ Security Scripts        +10-60s/host  Vulnerabilities               │
+│                                                                          │
+│  For speed: Uncheck all ⚡                                               │
+│  For info: Check Service Detection only                                 │
+│                                                                          │
+└──────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ PRESET CONFIGURATIONS                                                    │
+├──────────────────────────────────────────────────────────────────────────┤
+│                                                                          │
+│  ⚡ FASTEST (10-20 seconds)                                              │
+│  ├─ Timing: T5 (Insane)                                                 │
+│  ├─ Ports: 80,443                                                       │
+│  ├─ Scan Type: TCP Connect                                              │
+│  └─ Detection: All disabled                                             │
+│                                                                          │
+│  🚀 FAST (30-60 seconds)                                                 │
+│  ├─ Timing: T4 (Aggressive)                                             │
+│  ├─ Ports: 21,22,80,443,3389,8080                                       │
+│  ├─ Scan Type: TCP Connect                                              │
+│  └─ Detection: Service only                                             │
+│                                                                          │
+│  ⚖️ BALANCED (2-5 minutes) ⭐ RECOMMENDED                                │
+│  ├─ Timing: T4 (Aggressive)                                             │
+│  ├─ Ports: (empty = top 100)                                            │
+│  ├─ Scan Type: TCP Connect                                              │
+│  └─ Detection: Service + OS                                             │
+│                                                                          │
+│  🔍 THOROUGH (10-20 minutes)                                             │
+│  ├─ Timing: T4 (Aggressive)                                             │
+│  ├─ Ports: (empty = top 1000)                                           │
+│  ├─ Scan Type: TCP Connect                                              │
+│  └─ Detection: All enabled                                              │
+│                                                                          │
+└──────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ COMMON PORT LISTS (Copy & Paste)                                        │
+├──────────────────────────────────────────────────────────────────────────┤
+│                                                                          │
+│  Web Servers:                                                            │
+│  80,443,8080,8443                                                        │
+│                                                                          │
+│  Remote Access:                                                          │
+│  22,23,3389,5900                                                         │
+│                                                                          │
+│  Databases:                                                              │
+│  3306,5432,1433,27017,6379                                               │
+│                                                                          │
+│  File Sharing:                                                           │
+│  21,22,139,445,2049                                                      │
+│                                                                          │
+│  Email:                                                                  │
+│  25,110,143,465,587,993,995                                              │
+│                                                                          │
+│  Top 10 Most Common:                                                     │
+│  21,22,23,25,80,443,445,3389,8080,3306                                   │
+│                                                                          │
+│  Top 20 Most Common:                                                     │
+│  21,22,23,25,53,80,110,143,443,445,993,995,3306,3389,5432,8080,8443     │
+│                                                                          │
+└──────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ SPEED COMPARISON                                                         │
+├──────────────────────────────────────────────────────────────────────────┤
+│                                                                          │
+│  Configuration              Time        Speed vs Default                │
+│  ──────────────────────────────────────────────────────────────────────│
+│  T5 + 10 ports + no detect  10-20s      ⚡⚡⚡⚡⚡ 50x faster              │
+│  T4 + 20 ports + no detect  30-60s      ⚡⚡⚡⚡ 20x faster               │
+│  T4 + 100 ports + service   2-5m        ⚡⚡⚡ 5x faster                 │
+│  T3 + 1000 ports + all      10-20m      ⚡ Default                       │
+│  T2 + all ports + all       30-60m      🐌 2x slower                    │
+│                                                                          │
+└──────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ WHY IS IT SLOW?                                                          │
+├──────────────────────────────────────────────────────────────────────────┤
+│                                                                          │
+│  NetScanner (Python)        vs        Nmap (C)                          │
+│  ────────────────────────────────────────────────────────────────────   │
+│  • Interpreted language              • Compiled language                │
+│  • ~10-100x slower                   • Highly optimized                 │
+│  • Good for learning                 • Industry standard                │
+│  • Easy to modify                    • Hard to modify                   │
+│                                                                          │
+│  This is normal! Python will always be slower than C.                   │
+│  But with optimization, it's fast enough for most use cases.            │
+│                                                                          │
+└──────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ QUICK TIPS                                                               │
+├──────────────────────────────────────────────────────────────────────────┤
+│                                                                          │
+│  ✓ Start with fast scan, then dig deeper if needed                      │
+│  ✓ Use T4 timing for daily use                                          │
+│  ✓ Scan 10-100 ports instead of all 65535                               │
+│  ✓ Disable detection if you just need open/closed status                │
+│  ✓ Use "Test Scan" button to verify setup (scans localhost)             │
+│  ✓ Network Discovery takes 1-2 minutes (normal)                         │
+│                                                                          │
+│  ✗ Don't scan all 65535 ports unless necessary                          │
+│  ✗ Don't use T0-T2 unless you need stealth                              │
+│  ✗ Don't enable all detection for quick checks                          │
+│                                                                          │
+└──────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ EXAMPLE: Scan a web server quickly                                      │
+├──────────────────────────────────────────────────────────────────────────┤
+│                                                                          │
+│  1. Enter target: 192.168.1.100                                         │
+│  2. Enter ports: 80,443,8080,8443                                       │
+│  3. Select timing: T4 (Aggressive)                                      │
+│  4. Uncheck all detection options                                       │
+│  5. Click START SCAN                                                    │
+│                                                                          │
+│  Result: Scan completes in 10-15 seconds! ⚡                             │
+│                                                                          │
+└──────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ REMEMBER THE FORMULA                                                     │
+├──────────────────────────────────────────────────────────────────────────┤
+│                                                                          │
+│  Time = (Ports × Timeout) / Parallelism + Detection Time                │
+│                                                                          │
+│  To reduce time:                                                         │
+│  • Reduce Ports (scan fewer)                                            │
+│  • Reduce Timeout (use T4/T5)                                           │
+│  • Increase Parallelism (edit config)                                   │
+│  • Disable Detection (uncheck boxes)                                    │
+│                                                                          │
+└──────────────────────────────────────────────────────────────────────────┘
+
+╔══════════════════════════════════════════════════════════════════════════╗
+║  BOTTOM LINE: Use T4 timing + scan 10-100 ports = 10-50x faster! ⚡     ║
+╚══════════════════════════════════════════════════════════════════════════╝
+
+For detailed explanations, see:
+• SPEED_OPTIMIZATION_GUIDE.md - Complete optimization guide
+• SCANNING_STRATEGY_EXPLAINED.md - How scanning works
+• QUICK_REFERENCE.md - Quick reference for all features

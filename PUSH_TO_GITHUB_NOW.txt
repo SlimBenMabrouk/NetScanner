@@ -1,0 +1,157 @@
+╔══════════════════════════════════════════════════════════════════════════╗
+║                    PUSH TO GITHUB - START HERE!                          ║
+╚══════════════════════════════════════════════════════════════════════════╝
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ STEP 1: Create GitHub Repository                                        │
+├──────────────────────────────────────────────────────────────────────────┤
+│                                                                          │
+│  1. Go to: https://github.com                                           │
+│  2. Click: + (top right) → New repository                               │
+│  3. Name: netscanner                                                    │
+│  4. Description: Advanced Network Scanning Tool with GUI                │
+│  5. Visibility: ⚪ Public (recommended) or ⚪ Private                    │
+│  6. ❌ Do NOT check "Add a README file"                                 │
+│  7. ❌ Do NOT add .gitignore                                            │
+│  8. ❌ Do NOT choose a license                                          │
+│  9. Click: Create repository                                            │
+│                                                                          │
+│  ✅ Repository created!                                                 │
+│                                                                          │
+└──────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ STEP 2: Open Command Prompt                                             │
+├──────────────────────────────────────────────────────────────────────────┤
+│                                                                          │
+│  Windows:                                                                │
+│  • Press Win + R                                                         │
+│  • Type: cmd                                                             │
+│  • Press Enter                                                           │
+│                                                                          │
+│  Or:                                                                     │
+│  • Right-click in project folder                                        │
+│  • Select "Open in Terminal" or "Git Bash Here"                         │
+│                                                                          │
+└──────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ STEP 3: Copy & Paste These Commands                                     │
+├──────────────────────────────────────────────────────────────────────────┤
+│                                                                          │
+│  ⚠️ IMPORTANT: Replace YOUR_USERNAME with your GitHub username!         │
+│                                                                          │
+│  cd E:\nmap                                                              │
+│                                                                          │
+│  git init                                                                │
+│                                                                          │
+│  git add .                                                               │
+│                                                                          │
+│  git commit -m "Initial commit: NetScanner v1.0"                        │
+│                                                                          │
+│  git remote add origin https://github.com/YOUR_USERNAME/netscanner.git  │
+│                                                                          │
+│  git branch -M main                                                     │
+│                                                                          │
+│  git push -u origin main                                                │
+│                                                                          │
+└──────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ STEP 4: Enter Your Credentials                                          │
+├──────────────────────────────────────────────────────────────────────────┤
+│                                                                          │
+│  When prompted:                                                          │
+│  • Username: your_github_username                                       │
+│  • Password: YOUR_PERSONAL_ACCESS_TOKEN (NOT your password!)            │
+│                                                                          │
+│  Don't have a token? Get one here:                                      │
+│  https://github.com/settings/tokens                                     │
+│                                                                          │
+│  How to create token:                                                   │
+│  1. Click "Generate new token (classic)"                                │
+│  2. Name: "NetScanner Project"                                          │
+│  3. Select: ✅ repo                                                     │
+│  4. Click "Generate token"                                              │
+│  5. COPY THE TOKEN (you won't see it again!)                           │
+│  6. Use as password when pushing                                        │
+│                                                                          │
+└──────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ STEP 5: Verify on GitHub                                                │
+├──────────────────────────────────────────────────────────────────────────┤
+│                                                                          │
+│  1. Go to: https://github.com/YOUR_USERNAME/netscanner                  │
+│  2. You should see all your files! 🎉                                   │
+│  3. Check that README.md displays properly                              │
+│  4. Verify documentation is there                                       │
+│                                                                          │
+└──────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ STEP 6: Add Topics (Optional but Recommended)                           │
+├──────────────────────────────────────────────────────────────────────────┤
+│                                                                          │
+│  On your GitHub repository page:                                        │
+│  1. Click ⚙️ gear icon next to "About"                                  │
+│  2. Add topics:                                                          │
+│     • network-scanner                                                   │
+│     • security-tools                                                    │
+│     • python                                                            │
+│     • nmap                                                              │
+│     • cybersecurity                                                     │
+│     • port-scanner                                                      │
+│     • penetration-testing                                               │
+│     • tkinter                                                           │
+│     • gui-application                                                   │
+│  3. Click "Save changes"                                                │
+│                                                                          │
+└──────────────────────────────────────────────────────────────────────────┘
+
+╔══════════════════════════════════════════════════════════════════════════╗
+║                           DONE! 🎉                                       ║
+║                                                                          ║
+║  Your project is now on GitHub!                                         ║
+║  Share it with the world! 🌍                                            ║
+╚══════════════════════════════════════════════════════════════════════════╝
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ WHAT'S NEXT?                                                             │
+├──────────────────────────────────────────────────────────────────────────┤
+│                                                                          │
+│  ✅ Add to your resume/portfolio                                        │
+│  ✅ Share on LinkedIn                                                   │
+│  ✅ Share on Twitter/X                                                  │
+│  ✅ Add to your GitHub profile README                                   │
+│  ✅ Star your own repository (why not? 😄)                              │
+│                                                                          │
+└──────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ FUTURE UPDATES                                                           │
+├──────────────────────────────────────────────────────────────────────────┤
+│                                                                          │
+│  When you make changes:                                                 │
+│                                                                          │
+│  git add .                                                               │
+│  git commit -m "Description of changes"                                 │
+│  git push                                                                │
+│                                                                          │
+│  That's it! ✅                                                           │
+│                                                                          │
+└──────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ NEED HELP?                                                               │
+├──────────────────────────────────────────────────────────────────────────┤
+│                                                                          │
+│  📖 Detailed guide: GITHUB_SETUP_GUIDE.md                               │
+│  ⚡ Quick commands: GITHUB_QUICK_COMMANDS.txt                           │
+│  ✅ Checklist: PRE_PUSH_CHECKLIST.md                                    │
+│                                                                          │
+└──────────────────────────────────────────────────────────────────────────┘
+
+╔══════════════════════════════════════════════════════════════════════════╗
+║  REMEMBER: Replace YOUR_USERNAME with your actual GitHub username!      ║
+╚══════════════════════════════════════════════════════════════════════════╝

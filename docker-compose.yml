@@ -1,0 +1,35 @@
+version: '3.8'
+
+services:
+  scanner:
+    build: .
+    container_name: netscanner
+    network_mode: host
+    privileged: true
+    volumes:
+      - ./results:/app/results
+      - ./scripts:/app/scripts
+    environment:
+      - PYTHONUNBUFFERED=1
+    command: ["--help"]
+
+  api:
+    build: .
+    container_name: netscanner-api
+    network_mode: host
+    privileged: true
+    volumes:
+      - ./results:/app/results
+    command: ["python", "api_server.py"]
+    ports:
+      - "5000:5000"
+
+  frontend:
+    build: ./frontend
+    container_name: netscanner-ui
+    ports:
+      - "3000:3000"
+    environment:
+      - REACT_APP_API_URL=http://localhost:5000
+    depends_on:
+      - api

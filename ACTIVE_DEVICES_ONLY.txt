@@ -1,0 +1,166 @@
+╔══════════════════════════════════════════════════════════════════════════╗
+║          NETWORK DISCOVERY - ACTIVE DEVICES ONLY                         ║
+╚══════════════════════════════════════════════════════════════════════════╝
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ IMPORTANT: Only Shows CURRENTLY ACTIVE Devices                          │
+├──────────────────────────────────────────────────────────────────────────┤
+│                                                                          │
+│  ✅ SHOWS:                                                               │
+│  • Devices that are powered ON right now                                │
+│  • Devices that are CONNECTED right now                                 │
+│  • Devices that RESPOND to network probes                               │
+│                                                                          │
+│  ❌ DOES NOT SHOW:                                                       │
+│  • Devices that were connected in the past                              │
+│  • Saved devices in router memory                                       │
+│  • Devices that are powered off                                         │
+│  • Devices that are sleeping/hibernating                                │
+│  • Historical connection records                                        │
+│                                                                          │
+└──────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ COMPARISON: Router vs NetScanner                                        │
+├──────────────────────────────────────────────────────────────────────────┤
+│                                                                          │
+│  YOUR ROUTER SHOWS:                                                      │
+│  ┌────────────────────────────────────────────────────────────────┐    │
+│  │ 192.168.1.1  - Router          [Connected]                     │    │
+│  │ 192.168.1.10 - Desktop PC      [Connected]                     │    │
+│  │ 192.168.1.15 - Laptop          [Last seen: yesterday]          │    │
+│  │ 192.168.1.20 - Phone           [Connected]                     │    │
+│  │ 192.168.1.25 - Tablet          [Last seen: last week]          │    │
+│  │ 192.168.1.30 - Smart TV        [Connected]                     │    │
+│  │ 192.168.1.35 - Guest phone     [Last seen: 2 weeks ago]        │    │
+│  │ 192.168.1.40 - Old printer     [Last seen: 3 months ago]       │    │
+│  └────────────────────────────────────────────────────────────────┘    │
+│  Total: 8 devices (current + historical)                                │
+│                                                                          │
+│  NETSCANNER SHOWS:                                                       │
+│  ┌────────────────────────────────────────────────────────────────┐    │
+│  │ 192.168.1.1  - Router          [🟢 ACTIVE NOW]                 │    │
+│  │ 192.168.1.10 - Desktop PC      [🟢 ACTIVE NOW]                 │    │
+│  │ 192.168.1.20 - Phone           [🟢 ACTIVE NOW]                 │    │
+│  │ 192.168.1.30 - Smart TV        [🟢 ACTIVE NOW]                 │    │
+│  └────────────────────────────────────────────────────────────────┘    │
+│  Total: 4 devices (ONLY currently active)                               │
+│                                                                          │
+│  ✅ This is CORRECT and EXPECTED behavior!                              │
+│                                                                          │
+└──────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ HOW IT WORKS                                                             │
+├──────────────────────────────────────────────────────────────────────────┤
+│                                                                          │
+│  For each IP address (192.168.1.1 - 192.168.1.254):                    │
+│                                                                          │
+│  1. Try to connect to common ports:                                     │
+│     • 80 (HTTP), 443 (HTTPS), 22 (SSH), 445 (SMB), etc.                │
+│     • Timeout: 0.3 seconds                                              │
+│                                                                          │
+│  2. Try ICMP ping:                                                      │
+│     • Send ping packet                                                  │
+│     • Timeout: 1 second                                                 │
+│                                                                          │
+│  3. If ANY response:                                                    │
+│     ✅ Device is ACTIVE → Show it                                       │
+│                                                                          │
+│  4. If NO response:                                                     │
+│     ❌ Device is NOT active → Don't show it                             │
+│                                                                          │
+│  Result: Only devices responding RIGHT NOW are shown!                   │
+│                                                                          │
+└──────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ WHY YOU MIGHT NOT SEE A DEVICE                                           │
+├──────────────────────────────────────────────────────────────────────────┤
+│                                                                          │
+│  1. Device is powered off                                               │
+│     → Turn it on and scan again                                         │
+│                                                                          │
+│  2. Device is sleeping/hibernating                                      │
+│     → Wake it up and scan again                                         │
+│                                                                          │
+│  3. Firewall is blocking all connections                                │
+│     → Temporarily disable firewall                                      │
+│                                                                          │
+│  4. VM in NAT mode                                                      │
+│     → Change to Bridged mode                                            │
+│                                                                          │
+│  5. Device on different subnet                                          │
+│     → Scan manually by IP address                                       │
+│                                                                          │
+│  6. Wireless isolation enabled                                          │
+│     → Disable in router settings                                        │
+│                                                                          │
+└──────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ VERIFICATION TEST                                                        │
+├──────────────────────────────────────────────────────────────────────────┤
+│                                                                          │
+│  To verify a device is truly active:                                    │
+│                                                                          │
+│  Windows:                                                                │
+│  ping 192.168.1.10                                                      │
+│                                                                          │
+│  If you get replies → Device is ACTIVE ✅                               │
+│  If you get "Request timed out" → Device is NOT active ❌               │
+│                                                                          │
+└──────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ EXAMPLE SCENARIO                                                         │
+├──────────────────────────────────────────────────────────────────────────┤
+│                                                                          │
+│  Your home network has:                                                 │
+│  • Router (always on)                    → Shows in NetScanner ✅       │
+│  • Desktop PC (currently on)             → Shows in NetScanner ✅       │
+│  • Laptop (turned off)                   → Does NOT show ❌             │
+│  • Phone (connected to WiFi)             → Shows in NetScanner ✅       │
+│  • Tablet (sleeping)                     → Does NOT show ❌             │
+│  • Smart TV (on and connected)           → Shows in NetScanner ✅       │
+│  • Guest's phone (visited last week)     → Does NOT show ❌             │
+│  • Old printer (not used in months)      → Does NOT show ❌             │
+│                                                                          │
+│  NetScanner will show: 4 devices (Router, Desktop, Phone, TV)          │
+│  Router will show: 8 devices (all of them, including historical)        │
+│                                                                          │
+└──────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ BENEFITS OF SHOWING ONLY ACTIVE DEVICES                                  │
+├──────────────────────────────────────────────────────────────────────────┤
+│                                                                          │
+│  ✅ Accurate real-time view of your network                             │
+│  ✅ No clutter from old/offline devices                                 │
+│  ✅ Easy to see what's ACTUALLY connected right now                     │
+│  ✅ Better for security audits (see current attack surface)             │
+│  ✅ Faster scanning (skip offline devices)                              │
+│  ✅ Clear indication of device status                                   │
+│                                                                          │
+└──────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ QUICK TIPS                                                               │
+├──────────────────────────────────────────────────────────────────────────┤
+│                                                                          │
+│  • Run discovery when devices are powered on                            │
+│  • Wait for full scan (1-2 minutes)                                     │
+│  • If device missing, check if it's actually on                         │
+│  • For VMs, use Bridged network mode                                    │
+│  • Temporarily disable firewalls for better detection                   │
+│  • Check router to see historical devices                               │
+│                                                                          │
+└──────────────────────────────────────────────────────────────────────────┘
+
+╔══════════════════════════════════════════════════════════════════════════╗
+║  BOTTOM LINE:                                                            ║
+║  If NetScanner shows it → Device is ACTIVE RIGHT NOW! ✅                ║
+║  If NetScanner doesn't show it → Device is NOT currently active ❌      ║
+╚══════════════════════════════════════════════════════════════════════════╝
+
+For detailed explanation, see: NETWORK_DISCOVERY_EXPLAINED.md

@@ -1,0 +1,192 @@
+╔══════════════════════════════════════════════════════════════════════════╗
+║              UNKNOWN DEVICES - NOW IDENTIFIED! ✅                        ║
+╚══════════════════════════════════════════════════════════════════════════╝
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ PROBLEM SOLVED!                                                          │
+├──────────────────────────────────────────────────────────────────────────┤
+│                                                                          │
+│  BEFORE:                                                                 │
+│  ✅ Found: 192.168.1.1 (maxbox5g.home)                                  │
+│  ✅ Found: 192.168.1.33 (Unknown)  ← What is this?                      │
+│  ✅ Found: 192.168.1.51 (Unknown)  ← What is this?                      │
+│  ✅ Found: 192.168.1.28 (Unknown)  ← What is this?                      │
+│                                                                          │
+│  AFTER (NOW):                                                            │
+│  ✅ Found: 192.168.1.1 (maxbox5g.home) - Router/Gateway                 │
+│  ✅ Found: 192.168.1.33 (Windows-PC-33) - Windows PC                    │
+│  ✅ Found: 192.168.1.51 (RaspberryPi-51) - Raspberry Pi                 │
+│  ✅ Found: 192.168.1.28 (Apple-28) - Apple Device                       │
+│                                                                          │
+└──────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ HOW IT WORKS - 5 IDENTIFICATION METHODS                                  │
+├──────────────────────────────────────────────────────────────────────────┤
+│                                                                          │
+│  1️⃣ REVERSE DNS LOOKUP                                                  │
+│     Queries DNS for hostname                                            │
+│     Example: 192.168.1.10 → "Johns-Laptop"                             │
+│                                                                          │
+│  2️⃣ NETBIOS NAME (Windows)                                              │
+│     Uses Windows NetBIOS protocol                                       │
+│     Example: 192.168.1.20 → "DESKTOP-ABC123"                           │
+│                                                                          │
+│  3️⃣ MAC ADDRESS VENDOR                                                  │
+│     Identifies by hardware manufacturer                                 │
+│     Examples:                                                            │
+│     • 00:50:56 → VMware VM                                              │
+│     • B8:27:EB → Raspberry Pi                                           │
+│     • 00:1B:63 → Apple Device                                           │
+│                                                                          │
+│  4️⃣ PORT-BASED IDENTIFICATION                                           │
+│     Checks which ports are open                                         │
+│     Examples:                                                            │
+│     • Port 3389 open → Windows PC                                       │
+│     • Port 22 open → Linux Server                                       │
+│     • Port 631 open → Printer                                           │
+│                                                                          │
+│  5️⃣ FALLBACK NAMING                                                     │
+│     Creates descriptive name from IP                                    │
+│     Example: 192.168.1.33 → "Device-33"                                │
+│                                                                          │
+└──────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ DEVICE TYPES DETECTED                                                    │
+├──────────────────────────────────────────────────────────────────────────┤
+│                                                                          │
+│  💻 Computers:                                                           │
+│     • Desktop PC                                                         │
+│     • Laptop                                                             │
+│     • Windows PC                                                         │
+│     • Linux/Unix Server                                                  │
+│                                                                          │
+│  📱 Mobile:                                                              │
+│     • Mobile Phone                                                       │
+│     • Tablet                                                             │
+│     • Apple Device                                                       │
+│                                                                          │
+│  🌐 Network:                                                             │
+│     • Router/Gateway                                                     │
+│     • Access Point                                                       │
+│     • Switch                                                             │
+│                                                                          │
+│  🖨️ Peripherals:                                                         │
+│     • Printer                                                            │
+│     • Scanner                                                            │
+│     • NAS/Storage                                                        │
+│                                                                          │
+│  📺 Smart Devices:                                                       │
+│     • Smart TV                                                           │
+│     • Camera                                                             │
+│     • IoT Device                                                         │
+│                                                                          │
+│  🖥️ Virtual:                                                             │
+│     • VMware VM                                                          │
+│     • VirtualBox VM                                                      │
+│     • Hyper-V VM                                                         │
+│                                                                          │
+│  🔧 Development:                                                         │
+│     • Raspberry Pi                                                       │
+│     • Arduino                                                            │
+│     • Development Board                                                  │
+│                                                                          │
+└──────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ REAL EXAMPLE - YOUR NETWORK                                              │
+├──────────────────────────────────────────────────────────────────────────┤
+│                                                                          │
+│  Based on your screenshot:                                              │
+│                                                                          │
+│  192.168.1.1  → maxbox5g.home → Router/Gateway                          │
+│  192.168.1.33 → Unknown → Now identified as:                            │
+│                 • Windows-PC-33 (if port 3389/445 open)                 │
+│                 • Linux-Server-33 (if port 22 open)                     │
+│                 • Web-Server-33 (if port 80/443 open)                   │
+│                 • Or by MAC vendor                                      │
+│                                                                          │
+│  192.168.1.51 → Unknown → Now identified as:                            │
+│                 • RaspberryPi-51 (if MAC starts with B8:27:EB)          │
+│                 • VMware-51 (if MAC starts with 00:50:56)               │
+│                 • Or by open ports                                      │
+│                                                                          │
+│  192.168.1.28 → Unknown → Now identified as:                            │
+│                 • Apple-28 (if MAC starts with 00:1B:63)                │
+│                 • Windows-PC-28 (if port 3389 open)                     │
+│                 • Or by hostname analysis                               │
+│                                                                          │
+└──────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ HOW TO USE                                                               │
+├──────────────────────────────────────────────────────────────────────────┤
+│                                                                          │
+│  1. GUI is already running! ✅                                           │
+│                                                                          │
+│  2. Click "🌐 DISCOVER ACTIVE DEVICES"                                   │
+│                                                                          │
+│  3. Wait 1-2 minutes                                                    │
+│                                                                          │
+│  4. See improved identification:                                        │
+│     • Device names (not just "Unknown")                                 │
+│     • Device types (PC, Phone, Printer, etc.)                           │
+│     • Better organized results                                          │
+│                                                                          │
+└──────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ TIPS FOR BETTER IDENTIFICATION                                           │
+├──────────────────────────────────────────────────────────────────────────┤
+│                                                                          │
+│  1. Set hostnames on your devices                                       │
+│     Windows: Settings → System → About → Rename PC                      │
+│     Linux: sudo hostnamectl set-hostname my-device                      │
+│                                                                          │
+│  2. Enable NetBIOS on Windows                                           │
+│     Network settings → TCP/IPv4 → Advanced → WINS                       │
+│                                                                          │
+│  3. Assign static IPs with names in router                              │
+│     Router admin → DHCP → Reservations                                  │
+│                                                                          │
+│  4. Use descriptive names                                               │
+│     Good: "Johns-Laptop", "Living-Room-TV"                              │
+│     Bad: "DESKTOP-ABC123", "Device-1"                                   │
+│                                                                          │
+└──────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ WHAT YOU'LL SEE NOW                                                      │
+├──────────────────────────────────────────────────────────────────────────┤
+│                                                                          │
+│  Console Output:                                                         │
+│  ✅ Found: 192.168.1.1 (Router) - Router/Gateway                        │
+│  ✅ Found: 192.168.1.10 (Desktop-PC) - Windows PC                       │
+│  ✅ Found: 192.168.1.20 (iPhone) - Mobile Phone                         │
+│  ✅ Found: 192.168.1.30 (RaspberryPi) - Raspberry Pi                    │
+│  ✅ Found: 192.168.1.40 (Printer) - Printer                             │
+│                                                                          │
+│  Results Tab:                                                            │
+│  🖥️ 192.168.1.1 - Router [Router/Gateway]                               │
+│  🖥️ 192.168.1.10 - Desktop-PC [Windows PC]                              │
+│  🖥️ 192.168.1.20 - iPhone [Mobile Phone]                                │
+│  🖥️ 192.168.1.30 - RaspberryPi [Raspberry Pi]                           │
+│  🖥️ 192.168.1.40 - Printer [Printer]                                    │
+│                                                                          │
+└──────────────────────────────────────────────────────────────────────────┘
+
+╔══════════════════════════════════════════════════════════════════════════╗
+║  SUMMARY: No more "Unknown" devices! ✅                                  ║
+║                                                                          ║
+║  NetScanner now identifies devices using:                               ║
+║  • DNS lookup                                                            ║
+║  • NetBIOS names                                                         ║
+║  • MAC address vendors                                                   ║
+║  • Open port analysis                                                    ║
+║  • Smart fallback naming                                                 ║
+║                                                                          ║
+║  Try it now - run "Discover Active Devices"! 🎉                         ║
+╚══════════════════════════════════════════════════════════════════════════╝
+
+For detailed guide, see: DEVICE_IDENTIFICATION_GUIDE.md

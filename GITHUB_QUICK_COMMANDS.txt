@@ -1,0 +1,243 @@
+╔══════════════════════════════════════════════════════════════════════════╗
+║                  GITHUB PUSH - QUICK COMMAND REFERENCE                   ║
+╚══════════════════════════════════════════════════════════════════════════╝
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ FIRST TIME SETUP (Do this once)                                         │
+├──────────────────────────────────────────────────────────────────────────┤
+│                                                                          │
+│  1. Navigate to project folder:                                         │
+│     cd E:\nmap                                                           │
+│                                                                          │
+│  2. Configure Git (replace with your info):                             │
+│     git config --global user.name "Your Name"                           │
+│     git config --global user.email "your.email@example.com"             │
+│                                                                          │
+│  3. Initialize Git repository:                                          │
+│     git init                                                             │
+│                                                                          │
+│  4. Add all files:                                                      │
+│     git add .                                                            │
+│                                                                          │
+│  5. Create first commit:                                                │
+│     git commit -m "Initial commit: NetScanner v1.0"                     │
+│                                                                          │
+│  6. Create GitHub repository:                                           │
+│     - Go to https://github.com                                          │
+│     - Click + → New repository                                          │
+│     - Name: netscanner                                                  │
+│     - Click Create repository                                           │
+│                                                                          │
+│  7. Connect to GitHub (REPLACE YOUR_USERNAME!):                         │
+│     git remote add origin https://github.com/YOUR_USERNAME/netscanner.git│
+│                                                                          │
+│  8. Push to GitHub:                                                     │
+│     git branch -M main                                                  │
+│     git push -u origin main                                             │
+│                                                                          │
+└──────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ COPY & PASTE COMMANDS (First Time)                                      │
+├──────────────────────────────────────────────────────────────────────────┤
+│                                                                          │
+│  cd E:\nmap                                                              │
+│  git init                                                                │
+│  git add .                                                               │
+│  git commit -m "Initial commit: NetScanner v1.0"                        │
+│  git remote add origin https://github.com/YOUR_USERNAME/netscanner.git  │
+│  git branch -M main                                                     │
+│  git push -u origin main                                                │
+│                                                                          │
+│  ⚠️ REMEMBER: Replace YOUR_USERNAME with your GitHub username!          │
+│                                                                          │
+└──────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ FUTURE UPDATES (After first push)                                       │
+├──────────────────────────────────────────────────────────────────────────┤
+│                                                                          │
+│  1. Check what changed:                                                 │
+│     git status                                                           │
+│                                                                          │
+│  2. Add changes:                                                        │
+│     git add .                                                            │
+│                                                                          │
+│  3. Commit with message:                                                │
+│     git commit -m "Description of changes"                              │
+│                                                                          │
+│  4. Push to GitHub:                                                     │
+│     git push                                                             │
+│                                                                          │
+│  Done! ✅                                                                │
+│                                                                          │
+└──────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ COMMON COMMANDS                                                          │
+├──────────────────────────────────────────────────────────────────────────┤
+│                                                                          │
+│  Check status:                                                           │
+│  git status                                                              │
+│                                                                          │
+│  Add all files:                                                          │
+│  git add .                                                               │
+│                                                                          │
+│  Add specific file:                                                      │
+│  git add filename.py                                                     │
+│                                                                          │
+│  Commit changes:                                                         │
+│  git commit -m "Your message here"                                      │
+│                                                                          │
+│  Push to GitHub:                                                         │
+│  git push                                                                │
+│                                                                          │
+│  Pull latest changes:                                                    │
+│  git pull                                                                │
+│                                                                          │
+│  View commit history:                                                    │
+│  git log                                                                 │
+│                                                                          │
+│  View remote URL:                                                        │
+│  git remote -v                                                           │
+│                                                                          │
+└──────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ AUTHENTICATION                                                           │
+├──────────────────────────────────────────────────────────────────────────┤
+│                                                                          │
+│  GitHub no longer accepts passwords!                                    │
+│  You need a Personal Access Token (PAT)                                 │
+│                                                                          │
+│  How to get a token:                                                    │
+│  1. Go to: https://github.com/settings/tokens                          │
+│  2. Click: Generate new token (classic)                                 │
+│  3. Name: "NetScanner Project"                                          │
+│  4. Select: ✅ repo (full control)                                      │
+│  5. Click: Generate token                                               │
+│  6. COPY THE TOKEN (you won't see it again!)                           │
+│  7. Use token as password when pushing                                  │
+│                                                                          │
+└──────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ TROUBLESHOOTING                                                          │
+├──────────────────────────────────────────────────────────────────────────┤
+│                                                                          │
+│  Problem: "fatal: not a git repository"                                 │
+│  Solution: cd E:\nmap                                                    │
+│                                                                          │
+│  Problem: "remote origin already exists"                                │
+│  Solution: git remote remove origin                                     │
+│           git remote add origin URL                                     │
+│                                                                          │
+│  Problem: "failed to push"                                              │
+│  Solution: git pull origin main --allow-unrelated-histories             │
+│           git push origin main                                          │
+│                                                                          │
+│  Problem: "Authentication failed"                                       │
+│  Solution: Use Personal Access Token (see above)                        │
+│                                                                          │
+└──────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ GOOD COMMIT MESSAGE EXAMPLES                                             │
+├──────────────────────────────────────────────────────────────────────────┤
+│                                                                          │
+│  ✅ Good:                                                                │
+│  git commit -m "Add quick port selection buttons to GUI"               │
+│  git commit -m "Fix port parsing for empty input"                      │
+│  git commit -m "Update README with installation instructions"          │
+│  git commit -m "Improve scanning speed with T4 timing"                 │
+│  git commit -m "Add OS detection with TTL-based method"                │
+│                                                                          │
+│  ❌ Bad:                                                                 │
+│  git commit -m "update"                                                 │
+│  git commit -m "fix"                                                    │
+│  git commit -m "changes"                                                │
+│  git commit -m "stuff"                                                  │
+│                                                                          │
+└──────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ WORKFLOW EXAMPLE                                                         │
+├──────────────────────────────────────────────────────────────────────────┤
+│                                                                          │
+│  Day 1: Initial push                                                    │
+│  ─────────────────────────────────────────────────────────────────────  │
+│  cd E:\nmap                                                              │
+│  git init                                                                │
+│  git add .                                                               │
+│  git commit -m "Initial commit: NetScanner v1.0"                        │
+│  git remote add origin https://github.com/user/netscanner.git           │
+│  git push -u origin main                                                │
+│                                                                          │
+│  Day 2: Made some changes                                               │
+│  ─────────────────────────────────────────────────────────────────────  │
+│  # Edit files...                                                        │
+│  git status                    # See what changed                       │
+│  git add .                     # Add changes                            │
+│  git commit -m "Add new feature"                                        │
+│  git push                      # Push to GitHub                         │
+│                                                                          │
+│  Day 3: Fixed a bug                                                     │
+│  ─────────────────────────────────────────────────────────────────────  │
+│  # Fix bug...                                                           │
+│  git add netscanner_gui.py     # Add specific file                      │
+│  git commit -m "Fix OS detection bug"                                   │
+│  git push                                                                │
+│                                                                          │
+└──────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ CHECKLIST BEFORE PUSHING                                                 │
+├──────────────────────────────────────────────────────────────────────────┤
+│                                                                          │
+│  ☐ All files saved                                                      │
+│  ☐ No sensitive data (passwords, API keys)                             │
+│  ☐ .gitignore is correct                                               │
+│  ☐ README.md is updated                                                │
+│  ☐ Code is tested and working                                          │
+│  ☐ Commit message is clear                                             │
+│  ☐ GitHub repository created                                           │
+│  ☐ Personal Access Token ready (if needed)                             │
+│                                                                          │
+└──────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ AFTER PUSHING                                                            │
+├──────────────────────────────────────────────────────────────────────────┤
+│                                                                          │
+│  1. Visit your repository:                                              │
+│     https://github.com/YOUR_USERNAME/netscanner                         │
+│                                                                          │
+│  2. Verify all files are there                                          │
+│                                                                          │
+│  3. Check README displays correctly                                     │
+│                                                                          │
+│  4. Add repository topics:                                              │
+│     - network-scanner                                                   │
+│     - security-tools                                                    │
+│     - python                                                            │
+│     - nmap                                                              │
+│     - cybersecurity                                                     │
+│                                                                          │
+│  5. Share your project! 🎉                                              │
+│                                                                          │
+└──────────────────────────────────────────────────────────────────────────┘
+
+╔══════════════════════════════════════════════════════════════════════════╗
+║  QUICK START: Run these commands to push your project!                  ║
+║                                                                          ║
+║  cd E:\nmap                                                              ║
+║  git init                                                                ║
+║  git add .                                                               ║
+║  git commit -m "Initial commit: NetScanner v1.0"                        ║
+║  git remote add origin https://github.com/YOUR_USERNAME/netscanner.git  ║
+║  git push -u origin main                                                ║
+║                                                                          ║
+║  Replace YOUR_USERNAME with your GitHub username!                       ║
+╚══════════════════════════════════════════════════════════════════════════╝
+
+For detailed guide, see: GITHUB_SETUP_GUIDE.md
